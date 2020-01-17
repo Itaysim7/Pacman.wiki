@@ -1,0 +1,18 @@
+# variables
+game_service game;
+
+# functions
+## createObjFromJson(game_service game1) 
+constructor
+## update(game_service game1) 
+update the game
+## List<Fruit> creatFruits()
+Create a list of fruits from the game and returns list of fruits.
+## creatFruit(String str) 
+The function create object of Fruit From at string of json and returns the fruit.
+## creatGameServer(String str) 
+The function create object of GameServer From at string of json and return the GameServer.
+## creatRobot(String str)
+The function create object of Pacman From at string of json and returns the pacman.
+## creatRobotsList()
+Create a list of Pacman from the game and returns the list of pacmans.
