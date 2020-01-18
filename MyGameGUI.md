@@ -34,3 +34,5 @@ The function paint the robots by the choose of the user in a GUI window (just in
 ## addRobotToTheGameAuto()
 The function paint the robots by the algorithm in a GUI window (just in the beginning of the game) The algorithm choose for each robot the place of the source fruit with the biggest value
 ## run()
+
+![gui](https://user-images.githubusercontent.com/46937549/72663568-c18ce680-39fc-11ea-83e7-0c072d11bff4.jpg)
