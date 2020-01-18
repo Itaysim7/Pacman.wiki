@@ -1,4 +1,4 @@
-#variables:
+##variables:
 game_service game;
 DGraph g;
 Graph_Algo ga;
@@ -13,7 +13,7 @@ List<Fruit> fruits;
 List<Pacman> robots;
 createObjFromJson create;
 
-#functions:
+##functions:
 ## MyGameGUI()
 constructor
 ## init()
