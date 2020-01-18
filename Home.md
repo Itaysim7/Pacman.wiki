@@ -1,1 +1,1 @@
-Welcome to the opp3  wiki! This repository represents a game of robots and fruits, by mouse or automatic.
+Welcome to the opp3  wiki! This repository represent a game of robots and fruits, by mouse or automatic that featured on a GUI window.
