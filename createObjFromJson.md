@@ -15,4 +15,4 @@ The function create object of GameServer From a string of json and return the Ga
 ## creatRobot(String str)
 The function create object of Pacman From a string of json and returns the pacman.
 ## creatRobotsList()
-Create a list of Pacman from the game, sort the list by the speed of the pacmanand returns the list.
+Create a list of Pacman from the game,and returns the list.
