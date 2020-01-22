@@ -16,6 +16,6 @@ The user need to Update the game, fruit and pacman before each new request from 
 ## moveRobots()
 The function move the robots by algorithm.The algorithm find for each robot his next move by using the function best node.
 ## bestNode(int src) 
-Finds for a robot that located at src node the fruit that is the closest to him. If Fruits was selected earlier then the robot will not be able to select it eithe.Once fruit was selected, he is deleted from the list.
+Finds for a robot that located at node src, the fruit that is the closest to him.The functions return the next direction that the robot need to continue, if there is a robot that is already goes to this direction, this robot can't select this fruit.
 For evey fruit that is in the list of the fruits the function Calculating the shortest path from src to the fruit and choose the fruit with the best result.If the fruit is apple so the calculation of the shortestpath is from src to the src edge that the fruit is located,otherwise from src to the dest edge that the fruit is located(the edge is always from small vertex(src) to bigger vertex(dest).
 
